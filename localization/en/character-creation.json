@@ -1,0 +1,13 @@
+
+{
+    "title": "Character Creation",
+
+    "sex_choice": {
+        "title": "Choose your sex",
+        "description": "Your journey begins here.",
+        "female": "Female",
+        "male": "Male",
+        "no_selection": "No selection yet.",
+        "selected": "Selected sex: {sex}"
+    }
+}
