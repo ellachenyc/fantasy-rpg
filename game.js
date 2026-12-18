@@ -91,6 +91,7 @@ function chooseSex(sex) {
 
 
 // game starting function
+
 async function startGame() {
 
     try {
@@ -99,9 +100,14 @@ async function startGame() {
 
         renderSexChoice();
 
+        renderSaveSlots();
+
     } catch (error) {
 
-        setText("storyText", "Failed to load game content.");
+        setText(
+            "storyText",
+            "Failed to initialize game."
+        );
 
         console.error(error);
 

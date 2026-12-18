@@ -56,3 +56,62 @@ button:hover {
     color: #d4b478;
     margin-top: 30px;
 }
+
+
+#gameControls {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #62543e;
+}
+
+#gameControls h2 {
+    color: #d4b478;
+}
+
+#saveSlots {
+    display: grid;
+    gap: 12px;
+}
+
+.save-slot {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 16px;
+    background: #25222c;
+    border: 1px solid #62543e;
+    border-radius: 6px;
+}
+
+.save-info {
+    flex: 1;
+    min-width: 140px;
+}
+
+.save-info h3 {
+    color: #d4b478;
+    margin: 0 0 6px;
+}
+
+.save-info p {
+    color: #aaa1b4;
+    font-size: 13px;
+    margin: 0;
+}
+
+.save-slot button {
+    font-size: 14px;
+    padding: 10px 20px;
+}
+
+button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+#saveStatus {
+    color: #92b99a;
+    text-align: center;
+    margin-top: 20px;
+}
