@@ -1,0 +1,75 @@
+
+{
+    "start": "sex_choice",
+
+    "localizationFiles": [
+        "character-creation"
+    ],
+
+    "initialState": {
+        "player": {
+            "sex": null,
+            "race": null,
+            "gold": 0,
+            "inventory": [],
+            "traits": [],
+            "equipment": {}
+        },
+        "world": {
+            "day": 1,
+            "year": 1
+        },
+        "flags": {},
+        "relationships": {}
+    },
+
+    "scenes": {
+        "sex_choice": {
+            "choices": [
+                {
+                    "label": "female",
+                    "setPlayer": {"sex": "female"},
+                    "next": "race_choice"
+                },
+                {
+                    "label": "male",
+                    "setPlayer": {"sex": "male"},
+                    "next": "race_choice"
+                }
+            ]
+        },
+
+        "race_choice": {
+            "choices": [
+                {
+                    "label": "human",
+                    "setPlayer": {"race": "human"},
+                    "next": "starting_village"
+                },
+                {
+                    "label": "elf",
+                    "setPlayer": {"race": "elf"},
+                    "next": "starting_village"
+                }
+            ]
+        },
+
+        "starting_village": {
+            "choices": [
+                {
+                    "label": "explore",
+                    "next": "forest"
+                }
+            ]
+        },
+
+        "forest": {
+            "choices": [
+                {
+                    "label": "return",
+                    "next": "starting_village"
+                }
+            ]
+        }
+    }
+}

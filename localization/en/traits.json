@@ -1,0 +1,19 @@
+
+{
+    "traitText": {
+        "arcane_prodigy": {
+            "name": "Arcane Prodigy",
+            "description": "Born with an exceptionally rare affinity for magic, this character possesses extraordinary arcane potential."
+        },
+
+        "genius": {
+            "name": "Genius",
+            "description": "This character possesses exceptional intellectual abilities."
+        },
+
+        "ambitious": {
+            "name": "Ambitious",
+            "description": "This character constantly seeks greater power, influence and recognition."
+        }
+    }
+}

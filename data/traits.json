@@ -1,0 +1,51 @@
+
+{
+    "arcane_prodigy": {
+        "category": "congenital",
+        "rarity": "rare",
+
+        "genetics": {
+            "heritable": true,
+            "naturalChance": 0.005,
+            "inheritanceChance": 0.05
+        },
+
+        "modifiers": {
+            "magicLearningSpeed": 0.25,
+            "intelligence": 3
+        },
+
+        "events": {
+            "onBirth": "birth_arcane_prodigy"
+        }
+    },
+
+    "genius": {
+        "category": "congenital",
+        "rarity": "rare",
+
+        "genetics": {
+            "heritable": true,
+            "naturalChance": 0.01,
+            "inheritanceChance": 0.20
+        },
+
+        "modifiers": {
+            "intelligence": 5,
+            "learningSpeed": 0.15
+        }
+    },
+
+    "ambitious": {
+        "category": "personality",
+        "rarity": "common",
+
+        "genetics": {
+            "heritable": false
+        },
+
+        "modifiers": {
+            "politicalAmbition": 0.20
+        }
+    }
+}

@@ -1,0 +1,158 @@
+{
+    "general_pigmentation": {
+        "category": "pigmentation",
+        "essential": false,
+        "ploidy": 2,
+        "mutationRate": 0.001,
+        "mutationDistribution": {
+            "functional": 0.93,
+            "lof_benign": 0.04,
+            "lof_pathogenic": 0.01,
+            "gof_benign": 0.015,
+            "gof_pathogenic": 0.005
+        },
+        "expressionDistribution": {
+            "dominant": 0.20,
+            "recessive": 0.20,
+            "additive": 0.55,
+            "multiplicative": 0.05
+        },
+        "magnitudeDistribution": {
+            "0.001": 0.00001,
+            "0.01": 0.00499,
+            "0.1": 0.20,
+            "0.5": 0.25,
+            "1": 0.30,
+            "2": 0.20,
+            "4": 0.04,
+            "8": 0.00499,
+            "16": 0.00001
+        },
+        "effects": [
+            "hair_tone",
+            "skin_tone",
+            "eye_tone"
+        ],
+        "conditions": [
+            {
+                "condition": "albinism",
+                "countClasses": [
+                    "lof_benign",
+                    "lof_pathogenic"
+                ],
+                "minimumCount": 2
+            }
+        ]
+    },
+
+
+    "hair_color": {
+        "category": "pigmentation",
+        "kind": "categorical",
+        "essential": false,
+        "ploidy": 2,
+        "inheritance": "mendelian",
+        "expressionModel": "weighted_rgb",
+
+        "paletteFile": "hair_color.json",
+
+        "expressionRanges": {
+            "recessive": [0.1, 20],
+            "additive": [15, 40],
+            "dominant": [80, 95]
+        },
+
+        "alleles": {
+            "red": {
+                "expression": "additive",
+                "function": "functional",
+                "rgb": [180, 45, 30]
+            },
+
+            "red_recessive": {
+                "expression": "recessive",
+                "function": "functional",
+                "rgb": [180, 45, 30]
+            },
+
+            "black": {
+                "expression": "additive",
+                "function": "functional",
+                "rgb": [30, 26, 34]
+            },
+
+            "black_dominant": {
+                "expression": "dominant",
+                "function": "functional",
+                "rgb": [30, 26, 34]
+            },
+
+            "blond": {
+                "expression": "recessive",
+                "function": "functional",
+                "rgb": [240, 208, 120]
+            },
+
+            "brown_additive": {
+                "expression": "additive",
+                "function": "functional",
+                "rgb": [110, 66, 40]
+            },
+
+            "brown": {
+                "expression": "dominant",
+                "function": "functional",
+                "rgb": [110, 66, 40]
+            },
+
+            "brown_recessive": {
+                "expression": "recessive",
+                "function": "functional",
+                "rgb": [110, 66, 40]
+            },
+
+            "copper": {
+                "expression": "recessive",
+                "function": "functional",
+                "rgb": [195, 105, 50]
+            },
+
+            "silver": {
+                "expression": "dominant",
+                "function": "functional",
+                "rgb": [225, 228, 235]
+            }
+        },
+
+        "conversions": {
+            "black": {
+                "to": "blond",
+                "chance": 0.000003
+            },
+
+            "black_dominant": {
+                "to": "blond",
+                "chance": 0.000003
+            },
+
+            "brown": {
+                "to": "blond",
+                "chance": 0.000003
+            },
+
+            "brown_additive": {
+                "to": "blond",
+                "chance": 0.000003
+            },
+
+            "brown_recessive": {
+                "to": "blond",
+                "chance": 0.000003
+            }
+        },
+
+        "effects": [
+            "hair_color"
+        ]
+    }
+}
