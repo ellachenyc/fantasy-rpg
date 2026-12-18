@@ -54,8 +54,11 @@ function saveGame(slot) {
         );
 
     } catch (error) {
+        setText(
+            "saveStatus",
+            "Unable to save game: " + error.message
+        );
 
-        setText("saveStatus", "Unable to save game.");
         console.error(error);
 
     }

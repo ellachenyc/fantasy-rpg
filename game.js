@@ -5,6 +5,8 @@ let player = {
 
 let localization = {};
 
+let currentScene = "sex_choice";
+
 
 // reusable json caller 
 async function loadLocalization(filename) {
